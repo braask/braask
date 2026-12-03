@@ -2,9 +2,9 @@
 
 I'm a second-year student in the MSc in Engineering programme in Computer Engineering (civilingenjör, TKDAT) at [Chalmers](https://www.chalmers.se) in Gothenburg. I previously studied Engineering Nanoscience at LTH.
 
-I work with C, Java, Python, C# and TypeScript. I wrote my upper-secondary graduation project (*gymnasiearbete*) in React and .NET, and I'm learning Go.
+I work with C, Java, Python, C# and TypeScript. I wrote my high school graduation project (*gymnasiearbete*) in React and .NET, and I'm learning Go.
 
-I also run a homelab (brasklab) with self-hosted services, design in Shapr3D, and 3D-print on a Bambu Lab A1.
+I also run a homelab with self-hosted services, design in Shapr3D, and 3D-print on a Bambu Lab A1.
 
 ## Projects
 
